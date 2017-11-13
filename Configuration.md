@@ -1,5 +1,3 @@
-# Server-side config
-
 ## Game-structure
 **dm_timelimit** (def. 15):
 
