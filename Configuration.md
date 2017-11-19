@@ -51,6 +51,12 @@ Decay multiply
 
 IDLE limit (in seconds)
 
+**dm_gameloop** (def. 0):
+Game loop
+
+**dm_disablemapvote** (def. 0):
+If u want use custom mapvote
+
 ## Votemap configuration
 
 It located in "data\dm_data\vote_config.txt"
